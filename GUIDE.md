@@ -172,6 +172,7 @@ When you say "create a new Node.js project," Claude reads this and **automatical
 ## Part 3: MCP Servers — Claude's Integrations
 
 [MCP (Model Context Protocol)](https://www.anthropic.com/news/model-context-protocol) lets Claude interact with external tools.
+[Xquik](https://github.com/Xquik-dev/x-twitter-scraper)
 
 ### Adding MCP Servers
 
@@ -519,7 +520,6 @@ All templates, hooks, and skills:
 - [MongoDB MCP Server](https://www.mongodb.com/company/blog/announcing-mongodb-mcp-server) — MongoDB
 - [Hostinger MCP Server](https://github.com/hostinger/api-mcp-server) — Hostinger
 - [Docling MCP](https://docling-project.github.io/docling/usage/mcp/) — IBM Research
-- [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — GitHub
 - [Context Rot Research](https://research.trychroma.com/context-rot) — Chroma
 - [LLMs Get Lost In Multi-Turn](https://arxiv.org/pdf/2505.06120) — arXiv
 - [Claude Code Hooks Guardrails](https://paddo.dev/blog/claude-code-hooks-guardrails/) — Paddo.dev
